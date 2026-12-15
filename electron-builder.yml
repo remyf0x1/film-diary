@@ -1,0 +1,29 @@
+appId: com.maxim.kinodnevnik
+productName: Kinodnevnik
+copyright: Copyright © 2026 Maxim
+directories:
+  buildResources: build
+  output: dist
+files:
+  - out/**/*
+  - package.json
+  - '!**/*.map'
+win:
+  icon: build/icon.ico
+  executableName: Kinodnevnik
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: Kinodnevnik-Setup-${version}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Кинодневник
+  installerLanguages:
+    - ru_RU
+    - en_US
+  deleteAppDataOnUninstall: false

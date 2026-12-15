@@ -1,0 +1,10 @@
+node_modules/
+out/
+dist/
+build/
+.screenshots/
+.tmp-*/
+*.log
+*.zip
+*.tgz
+.DS_Store

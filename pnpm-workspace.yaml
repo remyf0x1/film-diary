@@ -1,0 +1,9 @@
+minimumReleaseAgeExclude:
+  - '@types/react@19.3.4'
+  - lucide-react@1.92.0
+packages:
+  - '.'
+allowBuilds:
+  electron: true
+  esbuild: true
+  electron-winstaller: false
